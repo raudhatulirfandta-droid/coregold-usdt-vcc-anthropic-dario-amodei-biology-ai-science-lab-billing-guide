@@ -55,4 +55,4 @@ Anthropic CEO 达里奥正深度参与生物学 AI 研发，甚至每日参加�
 ### 🚀 立即注册充值 CoreGold，为你的下一篇顶刊论文配齐科研工具卡
 
 👉 **[点击前往 CoreGold 官方网站注册开卡](https://app.coregold.io/signup?invite_code=ADvlj9b)**
-<img width="1983" height="793" alt="3" src="https://github.com/user-attachments/assets/83a9b3db-7b1b-4e14-bf8e-14c83da776d0" />
+<img width="1983" height="793" alt="5" src="https://github.com/user-attachments/assets/a51063ad-f27d-4944-93c2-edf54b78c468" />
